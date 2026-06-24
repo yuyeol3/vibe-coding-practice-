@@ -1,7 +1,22 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  images: {
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'www.visitbusan.net',
+      },
+      {
+        protocol: 'http',
+        hostname: 'www.visitbusan.net',
+      },
+      {
+        protocol: 'https',
+        hostname: 'apis.data.go.kr',
+      },
+    ],
+  },
 };
 
 export default nextConfig;
